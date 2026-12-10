@@ -1,5 +1,5 @@
 import { expect, test } from '@rstest/core';
-import { detailsFromUnknownData } from './details-from-unknown-data';
+import { detailsFromUnknownData } from './details-from-unknown-data.js';
 
 test('undefined', () => {
     expect(detailsFromUnknownData(undefined)).toEqual({});

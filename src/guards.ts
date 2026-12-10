@@ -1,4 +1,4 @@
-import type { PlainPrimitivesObject } from './types';
+import type { PlainPrimitivesObject } from './types.js';
 
 export const isErrorWithDetails = (
     target: unknown

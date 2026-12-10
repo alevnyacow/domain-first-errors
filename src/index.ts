@@ -1,2 +1,2 @@
-export { errorNamespace } from './error';
-export * from './types';
+export { errorNamespace } from './error.js';
+export * from './types.js';
