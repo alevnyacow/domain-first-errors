@@ -1,3 +1,10 @@
+## [4.2.5](https://github.com/alevnyacow/domain-first-errors/compare/v4.2.4...v4.2.5) (2026-12-10)
+
+
+### Bug Fixes
+
+* resolve types under moduleResolution node16/nodenext ([17d7668](https://github.com/alevnyacow/domain-first-errors/commit/17d766836d72a2a641278ae0cc176e079f7bb226)), closes [#1](https://github.com/alevnyacow/domain-first-errors/issues/1)
+
 ## [4.2.4](https://github.com/alevnyacow/domain-first-errors/compare/v4.2.3...v4.2.4) (2026-10-15)
 
 
