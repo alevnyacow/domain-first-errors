@@ -1,9 +1,9 @@
-import { detailsFromUnknownData } from './details-from-unknown-data';
+import { detailsFromUnknownData } from './details-from-unknown-data.js';
 import type {
     ErrorProps,
     PlainPrimitivesObject,
     SerializedError
-} from './types';
+} from './types.js';
 
 const defineErrorClass = <
     Details extends Record<string, unknown> = Record<string, unknown>,

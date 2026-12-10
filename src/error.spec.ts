@@ -1,5 +1,5 @@
 import { expect, test } from '@rstest/core';
-import { errorNamespace } from './error';
+import { errorNamespace } from './error.js';
 
 const UserErrors = errorNamespace('user');
 const UserAuth = UserErrors.subnamespace('auth');

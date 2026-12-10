@@ -1,5 +1,5 @@
-import { isErrorWithDetails } from './guards';
-import type { PlainPrimitivesObject } from './types';
+import { isErrorWithDetails } from './guards.js';
+import type { PlainPrimitivesObject } from './types.js';
 
 export const detailsFromUnknownData = (
     source: unknown
